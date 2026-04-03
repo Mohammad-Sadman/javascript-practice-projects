@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+h1 {
+    text-align: center;
+    padding: 25px;
+    background: #4c51bf;
+    color: white;
+    font-size: 2.2rem;
+}
+
+.subtitle {
+    text-align: center;
+    padding: 10px;
+    background: #f0f0f0;
+    color: #555;
+    font-style: italic;
+}
+
+.project {
+    padding: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.project:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #4c51bf;
+    border-left: 5px solid #4c51bf;
+    padding-left: 12px;
+}
+
+#guess-input {
+    width: 200px;
+    padding: 12px;
+    font-size: 1.1rem;
+    border: 2px solid #4c51bf;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+#guess-btn, #reset-btn {
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#guess-btn {
+    background: #4c51bf;
+    color: white;
+}
+
+#reset-btn {
+    background: #e53e3e;
+    color: white;
+}
+
+#guess-result {
+    margin: 15px 0;
+    font-size: 1.3rem;
+    font-weight: bold;
+    min-height: 30px;
+}
+
+#try-count {
+    font-weight: bold;
+    color: #4c51bf;
+}
+
+#value-input {
+    padding: 12px;
+    font-size: 1.1rem;
+    width: 150px;
+    border: 2px solid #4c51bf;
+    border-radius: 8px;
+}
+
+#from-unit {
+    padding: 12px;
+    font-size: 1.1rem;
+    border: 2px solid #4c51bf;
+    border-radius: 8px;
+    margin-left: 10px;
+}
+
+.conversions {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.conversions p {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+}
+
+.clock-container {
+    text-align: center;
+    background: #1a202c;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+#clock {
+    font-size: 3.5rem;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+    font-family: monospace;
+}
+
+#greeting {
+    font-size: 1.8rem;
+    margin-top: 10px;
+}
+
+form {
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#submit-btn {
+    background: #48bb78;
+    color: white;
+    padding: 14px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.error {
+    color: #e53e3e;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+.success {
+    margin-top: 15px;
+    padding: 15px;
+    background: #d4edda;
+    color: #155724;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+    }
+    #clock {
+        font-size: 2.8rem;
+    }
+}

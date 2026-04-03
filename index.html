@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Basics Practice - Mohammad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mohammad Sadman Tahiat</h1>
+        <p class="subtitle">C241100_Mohammad Sadman</p>
+
+        <div class="project">
+            <h2>1. Number Guessing Game</h2>
+            <div class="game">
+                <p id="guess-instruction">Computer has picked a number between 1 to 100</p>
+                <input type="number" id="guess-input" placeholder="Enter your guess (1-100)" min="1" max="100">
+                <button id="guess-btn">Guess</button>
+                <button id="reset-btn">Reset Game</button>
+                
+                <div id="guess-result" class="result"></div>
+                <div id="tries">Tries: <span id="try-count">0</span></div>
+            </div>
+        </div>
+
+        <div class="project">
+            <h2>2. Unit Converter (Length)</h2>
+            <div class="converter">
+                <input type="number" id="value-input" placeholder="Enter value" step="any">
+                <select id="from-unit">
+                    <option value="km">Kilometer (km)</option>
+                    <option value="m" selected>Meter (m)</option>
+                    <option value="cm">Centimeter (cm)</option>
+                    <option value="mm">Millimeter (mm)</option>
+                </select>
+                
+                <div class="conversions">
+                    <p><strong>km:</strong> <span id="km">0</span></p>
+                    <p><strong>m:</strong> <span id="m">0</span></p>
+                    <p><strong>cm:</strong> <span id="cm">0</span></p>
+                    <p><strong>mm:</strong> <span id="mm">0</span></p>
+                </div>
+                <div id="converter-error" class="error"></div>
+            </div>
+        </div>
+
+        <div class="project">
+            <h2>3. Digital Clock & Greeting</h2>
+            <div class="clock-container">
+                <div id="clock" class="clock">00:00:00</div>
+                <div id="greeting" class="greeting">Good Morning</div>
+            </div>
+        </div>
+
+        <div class="project">
+            <h2>4. Form Validator</h2>
+            <form id="validation-form">
+                <div class="form-group">
+                    <label>Name (min 3 letters):</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                    <span id="name-error" class="error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" id="email" placeholder="example@email.com">
+                    <span id="email-error" class="error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label>Age (18-60):</label>
+                    <input type="number" id="age" placeholder="Your age" min="1" max="100">
+                    <span id="age-error" class="error"></span>
+                </div>
+                
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree to the terms and conditions</label>
+                    <span id="terms-error" class="error"></span>
+                </div>
+                
+                <button type="button" id="submit-btn">Submit Form</button>
+                
+                <div id="form-success" class="success"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
