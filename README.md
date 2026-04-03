@@ -1,0 +1,2 @@
+# javascript-practice-projects
+A collection of 4 interactive JavaScript projects built with pure Vanilla JS (HTML + CSS + JavaScript).   Projects included: - Number Guessing Game - Unit Converter (Length) - Live Digital Clock with Greeting - Form Validation System  Perfect for practicing DOM manipulation, event handling, form validation, and basic JavaScript logic.  Ideal for beginners and portfolio showcase.
